@@ -1,0 +1,5 @@
+a=(6,3,8,5)
+b=list(a)
+b.sort()
+print(b)
+print(tuple(b))
